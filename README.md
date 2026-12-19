@@ -35,5 +35,3 @@ BardGPT learns character names, play format, spelling and fragments of grammar, 
 
 - `tiny_gpt.ipynb`: the notebook, from bigram to BardGPT
 - `learning-log.md`: notes after each session
-
-Following Andrej Karpathy's "Let's build GPT" approach, typed and run step by step.
